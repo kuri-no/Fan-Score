@@ -43,6 +43,7 @@ yarn-error.log*
 
 # Claude Code
 /.claude/
+/.mcp.json
 
 # documents
 CLAUDE.md
