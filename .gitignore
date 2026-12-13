@@ -24,7 +24,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# env files（.env.sample はGitに含める）
+# env files
 .env
 .env*.local
 
@@ -34,12 +34,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 
-# prisma（生成されたクライアント）
+# prisma
 /src/generated/
 
 # editor
 .vscode/*
 !.vscode/settings.json
+
+# Claude Code
+/.claude/
 
 # documents
 CLAUDE.md
