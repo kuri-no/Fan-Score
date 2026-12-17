@@ -1,0 +1,10 @@
+// 接続先の URL は prisma.config.ts に書く（Prisma 7 の仕様）
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
